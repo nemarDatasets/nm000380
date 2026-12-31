@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iEEG during direct electrical stimulation of orbitofrontal and other sites (Rao, Sellers et al., 2018): continuous-stimulation and single-pulse recordings",
-  "description": "Intracranial EEG (ECoG grids/strips and depth/stereo-EEG electrodes) from 17 adults undergoing inpatient seizure monitoring, recorded before, during and after direct electrical stimulation of the lateral orbitofrontal cortex and other sites. The dataset includes continuous 100 Hz stimulation and single-pulse stimulation recordings, along with mood and depression assessments. The associated study found that unilateral lateral OFC stimulation acutely improved mood in participants with moderate-to-severe baseline depression symptoms.",
-  "methods_description": "Recordings were made with Natus clinical, Tucker-Davis Technologies, or Alpha Omega NeuroOmega systems at 1-25 kHz. Continuous bipolar stimulation (1 or 6 mA, 100 Hz, 100 us pulse width, 100-200 s) was delivered with a Nicolet Cortical Stimulator, with a sham block at the start of each session. Mood was assessed with the tablet-based Immediate Mood Scaler and verbal reports. Single-pulse stimulation used 10 mA, 1 Hz, 500 us pulses.",
+  "description": "Intracranial EEG (ECoG grids/strips and depth electrodes) from 17 adults with drug-resistant epilepsy undergoing inpatient seizure monitoring. Recordings were made before, during, and after continuous 100 Hz direct electrical stimulation of the lateral orbitofrontal cortex and other sites, and during single-pulse electrical stimulation. The original study found that unilateral lateral OFC stimulation acutely improved mood in individuals with moderate-to-severe depression symptoms and suppressed low-frequency OFC power. The data are converted to iEEG-BIDS from the original Dryad release.",
+  "methods_description": "Recordings used Natus clinical, Tucker-Davis Technologies, or Alpha Omega NeuroOmega systems, with sampling rates of 1-25 kHz. Continuous stimulation was bipolar, biphasic and constant-current (1 or 6 mA, 100 Hz, 100 us pulse width, 100-200 s), with a sham block at the start of each session. Mood was assessed with the tablet-based Immediate Mood Scaler and verbal reports. Single-pulse stimulation used 10 mA at 1 Hz with a 500 us pulse width. Electrodes were localized by co-registering pre-operative MRI with post-operative CT.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,9 +41,6 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "electrocorticography"
-    },
-    {
       "term": "direct electrical stimulation"
     },
     {
@@ -56,6 +53,14 @@
     },
     {
       "term": "mood"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "single-pulse electrical stimulation"
     },
     {
       "term": "Epilepsy",
@@ -88,7 +93,8 @@
   "funding_references": [
     {
       "funder_name": "Defense Advanced Research Projects Agency (DARPA)",
-      "award_number": "W911NF-14-2-0043"
+      "award_number": "W911NF-14-2-0043",
+      "award_title": "SUBNETS program"
     }
   ],
   "resource_type_general": "Dataset",
@@ -108,8 +114,7 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".yml",
     ".zip"
   ],
-  "source_hash": "b69cee363d19a23c6c4e86fcc23f7ae52b4b71abdf2997565e3ffb1ddbb47839"
+  "source_hash": "146995cdab846fac14d02ae06014ef2c1b1ae35c50cb4c05e646adf7bb3a7c3c"
 }
